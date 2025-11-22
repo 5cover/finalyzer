@@ -1,0 +1,4 @@
+github.com/go-clang/clang-v14 v1.0.0 h1:z1qBt8FOM1o5dywHL5ZMc7E/arfUvy7Bxri36gsiu0o=
+github.com/go-clang/clang-v14 v1.0.0/go.mod h1:/Eo/1sTf6yFn6jZV9gY8bpg6Tkc/vsZlOnxIVZh1/0c=
+github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510 h1:El6M4kTTCOh6aBiKaUGG7oYTSPP8MxqL4YI3kZKwcP4=
+github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510/go.mod h1:pupxD2MaaD3pAXIBCelhxNneeOaAeabZDe5s4K6zSpQ=
